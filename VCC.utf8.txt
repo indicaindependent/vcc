@@ -5,10 +5,10 @@
   ╚████╔╝ ╚██████╗╚██████╗        GROUP INFO . 2026-12-11
    ╚═══╝   ╚═════╝ ╚═════╝        Ship it. Fix it. Ship it again.
 ════════════════════════════════════════════════════════════════════════════════
-GROUP ....... VCC. Builders who ship real tools in the open, and sign them the
-              way the old release scene did: a tag, a catalog number, an NFO
-              and greets. We keep the craft and leave the piracy behind.
-              Discord is our IRC. The repositories are where releases live.
+WHO ......... VCC. Vibe coding is the new release scene, and we ship in it:
+              real tools, built in the open, each with a tag, a catalog
+              number and an NFO. Release groups of old met up on IRC; our
+              home is the VCC discord. The repositories hold the releases.
 
 RELEASES .... VCC-001  vcc-x402   v0.1.0 testnet . 2026-12-07 . Apache-2.0
                        Tip. Sign. Settle.
@@ -25,15 +25,15 @@ VERIFY ...... Every release keeps its CLAIMS.md, its SECURITY.md and, for
               Nothing here asks you to trust a name: check the hashes and
               read the claims.
 
-START ....... Want rivals? Good. A tag, a catalog prefix nobody uses, a place
-              to call home and one release that helps someone. Then send the
-              Board a pull request. Compete on installs that work first time,
-              honest claims and fast fixes.
+YOURS ....... Put your own name on it. A crew name, a catalog prefix nobody
+              uses, a place your people hang out and one release that helps
+              someone. Then send the Board a pull request. Compete on installs
+              that work first time, honest claims and fast fixes.
 
 SECURITY .... Problems with this repository: the Security tab, "Report a
               vulnerability". Problems with a release: its own SECURITY.md.
 
-GREETS ...... Every group that ships in the open, and everyone who has filed a
+THANKS ...... Every crew that ships in the open, and everyone who has filed a
               bug report with a way to reproduce it.
 ════════════════════════════════════════════════════════════════════════════════
                       no gatekeeping . no course to buy

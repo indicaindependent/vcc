@@ -1,6 +1,7 @@
 # Release Board
-The record of every release made under [The VCC Standard](STANDARD.md). Each release keeps its own repository;
-this page is where they are listed. Listing is a record, not a certification.
+Every release made under [The VCC Standard](STANDARD.md), by us or by anyone shipping under their own brand.
+Each release keeps its own repository; this page is where they're listed. A listing is a record, not a
+certification.
 
 | Catalog | Project | Status | Links |
 |---|---|---|---|
@@ -9,8 +10,8 @@ this page is where they are listed. Listing is a record, not a certification.
 
 VCC-001 shipped before this standard was written, and claims no retroactive compliance.
 
-## Add your group's release
-Open a pull request adding one row, with: group / catalog / title / version (and revision) / status / date /
+## Add your release
+Open a pull request adding one row, with: crew / catalog / title / version (and revision) / status / date /
 tagged source / licence / download and checksums / NFO and plain twin / what it supersedes or what withdrew it /
 reviewer. See [CONTRIBUTING.md](CONTRIBUTING.md).
 

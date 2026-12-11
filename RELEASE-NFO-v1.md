@@ -15,15 +15,15 @@ answers for it. No VCC branding or Discord membership is needed to use this form
 ## Required order
 | Section | Holds |
 |---|---|
-| Masthead | Group tag and art (optional wording) |
+| Masthead | Your name and art (optional wording) |
 | RELEASE | Project, catalog, version, status, timestamp with zone, platform and architecture, licence, exact source commit |
 | PURPOSE | Who it serves, what works, one real limitation |
 | VERIFY | Each payload's filename, then its full SHA-256 on its own line; where the checksums live; signed or unsigned |
 | INSTALL | Requirements; install, upgrade and removal; what stays behind |
 | CLAIMS | Feature list with evidence, matching CLAIMS.md |
 | SECURITY | The private reporting route; data, network and privilege disclosure |
-| GREETS | Consented credits and upstream notices |
-| Sign-off | The group's last line |
+| THANKS | Credits (with their OK) and upstream notices |
+| Sign-off | Your crew's last line |
 
 ## Checksums
 Ship `SHA256SUMS.txt` with one standard `hash  filename` line per payload. Never hash the checksum file inside

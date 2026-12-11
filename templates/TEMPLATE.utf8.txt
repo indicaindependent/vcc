@@ -5,7 +5,7 @@
                        <one short line for this tool>
 
  RELEASE ────────────────────────────────────────────────────────────────────
-   catalog   <PREFIX-000>          version   <x.y.z, revision if repacked>
+   catalog   <PREFIX-000>          version   <x.y.z, revision if rebuilt>
    status    <released / test build / reserved>
    date      <YYYY-MM-DD hh:mm, with zone>
    platform  <OS and architecture per payload>
@@ -30,7 +30,7 @@
  SECURITY ───────────────────────────────────────────────────────────────────
    <private report route; data, network and privileges>
 
- GREETS ─────────────────────────────────────────────────────────────────────
+ THANKS ─────────────────────────────────────────────────────────────────────
    <people and projects who helped, with their permission>
 
  ░▒▓█████████████████████████████████████████████████████████████████████▓▒░

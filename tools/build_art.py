@@ -38,7 +38,7 @@ def pill(xr, y, s, col, c, big=False):
     return (f'<rect x="{xr-w}" y="{y}" width="{w}" height="{h}" rx="{h/2}" fill="{c["panel2"]}" stroke="{col}" stroke-width="2"/>'
             + txt(xr - w / 2, y + h * 0.68, s, f, col, 800, MONO, "middle", 1))
 def shade(x, y, w, h, c, flip=False):
-    """The scene's shade strip as solid blocks: light, medium, dark, then full."""
+    """The classic shade strip as solid blocks: light, medium, dark, then full."""
     cols = [c["s1"], c["s2"], c["s3"], c["green"]]
     if flip: cols = cols[::-1]
     step = w / 4
@@ -48,13 +48,13 @@ def banner(c):
     b = shade(64, 64, 220, 14, c) + f'<rect x="284" y="64" width="712" height="14" fill="{c["green"]}"/>' + shade(996, 64, 220, 14, c, True)
     b += txt(64, 200, "VCC", 120, c["text"], 800, MONO, ls=10)
     b += txt(400, 150, "OPEN SOURCE . OPEN MINDS", 22, c["green"], 700, MONO, ls=4)
-    b += txt(400, 190, "Release-group craft, without the piracy.", 26, c["text"], 600)
+    b += txt(400, 190, "Vibe coding is the new release scene.", 26, c["text"], 600)
     b += txt(400, 224, "Ship it. Fix it. Ship it again.", 19, c["muted"], 400)
     b += shade(64, 252, 220, 14, c) + f'<rect x="284" y="252" width="712" height="14" fill="{c["green"]}"/>' + shade(996, 252, 220, 14, c, True)
     b += txt(64, 318, "VCC-001", 15, c["gold"], 800, MONO, ls=2) + txt(150, 318, "vcc-x402", 15, c["text"], 600, MONO)
     b += txt(310, 318, "VCC-002", 15, c["gold"], 800, MONO, ls=2) + txt(396, 318, "Lanewire", 15, c["text"], 600, MONO)
     b += txt(1216, 318, "VCC ON DISCORD  .  THE VCC STANDARD v1  .  CC BY 4.0", 14, c["muted"], 700, MONO, "end", 1.5)
-    return svg(1280, 356, b, "VCC. Open source, open minds. Release-group craft, without the piracy. Ship it. Fix it. Ship it again.", c)
+    return svg(1280, 356, b, "VCC. Open source, open minds. Vibe coding is the new release scene. Ship it. Fix it. Ship it again.", c)
 
 def releases(c):
     """Sized for phones too: the smallest text here is still about 7 px on a 360 px screen."""

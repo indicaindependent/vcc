@@ -2,7 +2,7 @@
 **v1 . 2026-12-11 . OPEN SOURCE . OPEN MINDS**
 
 A good release tells a stranger three things: what they are getting, how to check it, and who will put it right.
-These ten promises are how we answer. Any group can adopt them under its own tag.
+These ten promises are how we answer. Take them, put your own name on them, and ship under your own brand.
 
 ## Ten promises
 
@@ -18,33 +18,33 @@ These ten promises are how we answer. Any group can adopt them under its own tag
    storage and what uninstalling leaves behind.
 6. **Keep private things private.** Scan the source, the payloads and the notes. No credentials, private
    infrastructure or personal data in a release. Say which keys are public and where private keys live.
-7. **Build for consenting users.** No stolen software, cracks, malware, or tools meant to act on people or
-   systems without permission. Document the intended use and real limitations.
+7. **Build for consenting users.** No stolen software, malware, or tools meant to act on people or systems
+   without their consent. Document the intended use and real limitations.
 8. **Make it readable and reportable.** Ship a plain-text twin of the NFO. SECURITY.md names a private
    reporting route that works, and the supported versions. Test the route before you list it.
-9. **Credit the work.** Greets are for people and projects who helped. Ask before naming anyone. A thank-you
+9. **Credit the work.** Thank the people and projects who helped, and ask before naming anyone. A thank-you
    is not a licence, and not an endorsement.
 10. **Own the second release.** Keep a dated correction trail. Tell users what changed, what to stop using and
     what to download instead. Never swap a binary under an old hash or quietly move a tag.
 
 ## What gets a number
-A catalog number belongs to a **project**, not to a build. VCC-001 stays VCC-001 across every version. A group
+A catalog number belongs to a **project**, not to a build. VCC-001 stays VCC-001 across every version. A crew
 owns its prefix and never reuses a number. A fork credits the release it came from and uses its own tag.
 
 | Word | Means |
 |---|---|
-| **FIX** | A code change, with a new version. |
-| **REPACK** | The same source with a packaging correction, and a new artifact identity. |
-| **PROPER** | A tested replacement for one specific faulty release. Link both ways. |
-| **NUKE** | Our own withdrawal of our own release. Never a verdict on a rival. Keep the advisory and the hashes. |
+| **HOTFIX** | A code change, with a new version. |
+| **REBUILD** | The same source with a packaging fix, and a new artifact identity. |
+| **CORRECTION** | A tested replacement for one specific broken release. Link both ways. |
+| **WITHDRAWN** | We pulled our own release. Never a verdict on someone else's. Keep the notice and the hashes. |
 
-A typo needs a dated edit, not a NUKE.
+A typo needs a dated edit, not a withdrawal.
 
 ## From workbench to Board
 1. The maker freezes a candidate.
 2. A reviewer checks a fresh download, the claims, accessibility and the install path. If one person did both
    jobs, say so.
-3. The group's release owner decides whether to ship.
+3. The crew's release owner decides whether to ship.
 4. Source, payloads, NFO and checksums are published together. Then the Board entry, then the announcement.
 
 If a check fails, the entry stays reserved, not released.
