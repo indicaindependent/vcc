@@ -1,0 +1,37 @@
+ ░▒▓█████████████████████████████████████████████████████████████████████▓▒░
+                       <GROUP> presents <PROJECT>
+                         OPEN SOURCE . OPEN MINDS
+ ░▒▓█████████████████████████████████████████████████████████████████████▓▒░
+                       <one short line for this tool>
+
+ RELEASE ────────────────────────────────────────────────────────────────────
+   catalog   <PREFIX-000>          version   <x.y.z, revision if repacked>
+   status    <released / test build / reserved>
+   date      <YYYY-MM-DD hh:mm, with zone>
+   platform  <OS and architecture per payload>
+   licence   <SPDX id>
+   source    <repo URL @ exact commit>
+
+ PURPOSE ────────────────────────────────────────────────────────────────────
+   <who this helps, what works, and one real limitation>
+
+ VERIFY ─────────────────────────────────────────────────────────────────────
+   <payload filename>  <size>
+   <full 64-character SHA-256 on its own line>
+   checksums  <where SHA256SUMS.txt lives>
+   signing    <signed how / unsigned>
+
+ INSTALL ────────────────────────────────────────────────────────────────────
+   <requirements; install; upgrade; uninstall; what stays behind>
+
+ CLAIMS ─────────────────────────────────────────────────────────────────────
+   <feature: status, evidence>  (same facts as CLAIMS.md)
+
+ SECURITY ───────────────────────────────────────────────────────────────────
+   <private report route; data, network and privileges>
+
+ GREETS ─────────────────────────────────────────────────────────────────────
+   <people and projects who helped, with their permission>
+
+ ░▒▓█████████████████████████████████████████████████████████████████████▓▒░
+                            <GROUP SIGN-OFF>

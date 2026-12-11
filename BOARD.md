@@ -1,0 +1,19 @@
+# Release Board
+The record of every release made under [The VCC Standard](STANDARD.md). Each release keeps its own repository;
+this page is where they are listed. Listing is a record, not a certification.
+
+| Catalog | Project | Status | Links |
+|---|---|---|---|
+| **VCC-001** | **vcc-x402**: x402 micropayments for Discord | Released: v0.1.0 (testnet), 2026-12-07 | [repo](https://github.com/indicaindependent/vcc-x402) . [release](https://github.com/indicaindependent/vcc-x402/releases/tag/v0.1.0) . [claims](https://github.com/indicaindependent/vcc-x402/blob/main/CLAIMS.md) |
+| **VCC-002** | **Lanewire**: two-way lanes for your Base44 Superagent | Test builds; public release pending (latest 0.3.2, 2026-12-11) | [repo](https://github.com/indicaindependent/vcc-lanewire) . [claims](https://github.com/indicaindependent/vcc-lanewire/blob/main/CLAIMS.md) |
+
+VCC-001 shipped before this standard was written, and claims no retroactive compliance.
+
+## Add your group's release
+Open a pull request adding one row, with: group / catalog / title / version (and revision) / status / date /
+tagged source / licence / download and checksums / NFO and plain twin / what it supersedes or what withdrew it /
+reviewer. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+Maintainers check those items, not popularity or politics. A conflicting entry never displaces an existing row
+automatically. Impersonation, unsafe links and unsupported claims are declined with a written reason, and you can
+fix and resubmit. Released, superseded and withdrawn entries stay listed, with dated reasons.

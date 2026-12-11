@@ -1,0 +1,40 @@
+ ÛÛป   ÛÛป ÛÛÛÛÛÛป ÛÛÛÛÛÛป        ฐฑฒ  OPEN SOURCE . OPEN MINDS  ฒฑฐ
+ ÛÛบ   ÛÛบÛÛษออออผÛÛษออออผ
+ ÛÛบ   ÛÛบÛÛบ     ÛÛบ             VCC on discord presents
+ ศÛÛป ÛÛษผÛÛบ     ÛÛบ
+  ศÛÛÛÛษผ ศÛÛÛÛÛÛปศÛÛÛÛÛÛป        GROUP INFO . 2026-12-11
+   ศอออผ   ศอออออผ ศอออออผ        Ship it. Fix it. Ship it again.
+ออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+GROUP ....... VCC. Builders who ship real tools in the open, and sign them the
+              way the old release scene did: a tag, a catalog number, an NFO
+              and greets. We keep the craft and leave the piracy behind.
+              Discord is our IRC. The repositories are where releases live.
+
+RELEASES .... VCC-001  vcc-x402   v0.1.0 testnet . 2026-12-07 . Apache-2.0
+                       Tip. Sign. Settle.
+              VCC-002  Lanewire   0.3.2 test build . 2026-12-11 . Apache-2.0
+                       Name it. Pair it. Hear it.
+              Full record: BOARD.md in this repository.
+
+STANDARD .... The VCC Standard v1: ten promises, from "show the source" to
+              "own the second release". Release NFO v1: the open format this
+              file follows. Both in this repository, CC BY 4.0.
+
+VERIFY ...... Every release keeps its CLAIMS.md, its SECURITY.md and, for
+              anything you download, its SHA256SUMS.txt in its own repository.
+              Nothing here asks you to trust a name: check the hashes and
+              read the claims.
+
+START ....... Want rivals? Good. A tag, a catalog prefix nobody uses, a place
+              to call home and one release that helps someone. Then send the
+              Board a pull request. Compete on installs that work first time,
+              honest claims and fast fixes.
+
+SECURITY .... Problems with this repository: the Security tab, "Report a
+              vulnerability". Problems with a release: its own SECURITY.md.
+
+GREETS ...... Every group that ships in the open, and everyone who has filed a
+              bug report with a way to reproduce it.
+ออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออออ
+                      no gatekeeping . no course to buy
+                             VCC // ship it again
