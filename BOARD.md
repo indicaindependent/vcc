@@ -6,7 +6,7 @@ certification.
 | Catalog | Project | Status | Links |
 |---|---|---|---|
 | **VCC-001** | **vcc-x402**: x402 micropayments for Discord | Released: v0.1.0 (testnet), 2026-12-07 | [repo](https://github.com/indicaindependent/vcc-x402) . [release](https://github.com/indicaindependent/vcc-x402/releases/tag/v0.1.0) . [claims](https://github.com/indicaindependent/vcc-x402/blob/main/CLAIMS.md) |
-| **VCC-002** | **Lanewire**: two-way lanes for your Base44 Superagent | Test builds; public release pending (latest 0.3.2, 2026-12-11) | [repo](https://github.com/indicaindependent/vcc-lanewire) . [claims](https://github.com/indicaindependent/vcc-lanewire/blob/main/CLAIMS.md) |
+| **VCC-002** | **Lanewire**: two-way lanes for your Base44 Superagent | Released: 0.3.2, 2026-12-12 | [repo](https://github.com/indicaindependent/vcc-lanewire) . [release](https://github.com/indicaindependent/vcc-lanewire/releases/tag/v0.3.2) . [claims](https://github.com/indicaindependent/vcc-lanewire/blob/main/CLAIMS.md) |
 
 VCC-001 shipped before this standard was written, and claims no retroactive compliance.
 

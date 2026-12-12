@@ -21,8 +21,8 @@ RELEASES = [
          facts=[("version", "v0.1.0 testnet"), ("released", "2026-12-07"), ("licence", "Apache-2.0"), ("runs on", "Discord + Cloudflare Workers")]),
     dict(cat="VCC-002", name="Lanewire", line="Name it. Pair it. Hear it.",
          what="Two-way lanes for your Base44 Superagent. Signed, labelled, no copy-paste after setup.",
-         status="TEST BUILD", status_col="gold",
-         facts=[("version", "0.3.2 test build"), ("built", "2026-12-11"), ("licence", "Apache-2.0"), ("runs on", "Windows 10/11 + Linux")]),
+         status="RELEASED", status_col="green",
+         facts=[("version", "0.3.2"), ("released", "2026-12-12"), ("licence", "Apache-2.0"), ("runs on", "Windows 10/11 + Linux")]),
 ]
 def esc(s): return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 def txt(x, y, s, size, fill, weight=400, family=SANS, anchor="start", ls=0):
@@ -75,7 +75,7 @@ def releases(c):
             b += txt(x + 18, y + 220, k.upper(), 16, c["muted"], 800, MONO, ls=1.5)
             b += txt(x + 18, y + 254, v, 24, c["text"], 700)
         y += 324
-    return svg(1280, y + 12, b, "The releases: VCC-001 vcc-x402, released v0.1.0 testnet 2026-12-07; VCC-002 Lanewire, 0.3.2 test build 2026-12-11", c)
+    return svg(1280, y + 12, b, "The releases: VCC-001 vcc-x402, released v0.1.0 testnet 2026-12-07; VCC-002 Lanewire, released 0.3.2 2026-12-12", c)
 
 def trust(c):
     steps = [("SOURCE", "The exact tag and commit,", "licence and notices."),
