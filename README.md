@@ -34,9 +34,6 @@ Vibe coding put real software in everyone's hands. What usually goes missing is 
 recognise, a number that tracks it, and one file that says what it is, how to check it and who fixes it when it
 breaks. VCC does that in public, with tools we built and have the right to ship, under licences anyone can read.
 
-**The whole point is that you do it too, under your own brand.** Copy the format, take the Standard, start your
-own crew. We'd rather see a hundred tags on the Board than one.
-
 Release groups of old met up on IRC. **Our home is the VCC discord.** The chat is where a crew hangs out; the
 repository is where its releases live, and everything you need to trust one (source, NFO, hashes, how to report
 a problem) is in public files you can read without an account.
@@ -65,18 +62,6 @@ HOTFIX, REBUILD, CORRECTION and WITHDRAWN mean: **[STANDARD.md](STANDARD.md)**.
 Every VCC release ships one: a text file with a block-letter logo that tells a stranger what they're getting.
 **[Release NFO v1](RELEASE-NFO-v1.md)** is the open format: CP437 bytes in the `.nfo`, a UTF-8 `.txt` copy, a
 plain-language twin, and a fixed order of sections from RELEASE to THANKS.
-
-## Start your own crew
-
-Friendly competition is the fun part. You need four things:
-
-1. **A name.** Yours, not ours. That's your brand.
-2. **A catalog prefix** nobody on the Board uses.
-3. **A home:** a server, a channel, wherever your people are.
-4. **One release that helps someone.**
-
-Then send the Board a pull request ([CONTRIBUTING.md](CONTRIBUTING.md)). Compete on installs that work first
-time, honest claims, clean NFOs and how fast you fix what breaks.
 
 ## Tools
 

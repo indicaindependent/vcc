@@ -25,11 +25,6 @@ VERIFY ...... Every release keeps its CLAIMS.md, its SECURITY.md and, for
               Nothing here asks you to trust a name: check the hashes and
               read the claims.
 
-YOURS ....... Put your own name on it. A crew name, a catalog prefix nobody
-              uses, a place your people hang out and one release that helps
-              someone. Then send the Board a pull request. Compete on installs
-              that work first time, honest claims and fast fixes.
-
 SECURITY .... Problems with this repository: the Security tab, "Report a
               vulnerability". Problems with a release: its own SECURITY.md.
 
