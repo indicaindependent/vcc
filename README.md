@@ -55,7 +55,7 @@ HOTFIX, REBUILD, CORRECTION and WITHDRAWN mean: **[STANDARD.md](STANDARD.md)**.
 
 ## The NFO
 
-<img src="docs/assets/nfo-preview.png" alt="The VCC info NFO: VCC block-letter masthead, OPEN SOURCE . OPEN MINDS, then the who, releases, standard, verify, start your own, security and thanks sections, signed VCC // ship it again." width="100%">
+<img src="docs/assets/nfo-preview.png" alt="The VCC info NFO: VCC block-letter masthead, OPEN SOURCE . OPEN MINDS, then the who, releases, standard, verify, security and thanks sections, signed VCC // ship it again." width="100%">
 
 <sub>[`VCC.nfo`](VCC.nfo), our info sheet, rendered from its CP437 bytes. Plain UTF-8 copy: [`VCC.utf8.txt`](VCC.utf8.txt).</sub>
 
