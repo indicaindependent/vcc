@@ -17,14 +17,14 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/releases-light.svg">
-  <img src="docs/assets/releases-dark.svg" alt="VCC-001 vcc-x402: Tip. Sign. Settle. Released v0.1.0 testnet on 2026-12-07, Apache-2.0. VCC-002 Lanewire: Name it. Pair it. Hear it. Released 0.3.2 on 2026-12-12, Apache-2.0, Windows 10/11 and Linux." width="100%">
+  <img src="docs/assets/releases-dark.svg" alt="VCC-001 vcc-x402: Tip. Sign. Settle. Released v0.1.0 testnet on 2026-12-07, Apache-2.0. VCC-002 Lanewire: Name it. Pair it. Hear it. Released 0.3.3 on 2026-12-12, Apache-2.0, Windows 10/11 and Linux." width="100%">
 </picture>
 
 **[VCC-001 . vcc-x402](https://github.com/indicaindependent/vcc-x402)**: pay-per-command micropayments for Discord.
 One signature, USDC wallet to wallet. [Release v0.1.0](https://github.com/indicaindependent/vcc-x402/releases/tag/v0.1.0) (testnet).
 
 **[VCC-002 . Lanewire](https://github.com/indicaindependent/vcc-lanewire)**: two-way lanes for your Base44 Superagent.
-Signed, labelled, no copy-paste after setup. [Release 0.3.2](https://github.com/indicaindependent/vcc-lanewire/releases/tag/v0.3.2) (Windows).
+Signed, labelled, no copy-paste after setup. [Release 0.3.3](https://github.com/indicaindependent/vcc-lanewire/releases/tag/v0.3.3) (Windows).
 
 Every release lives in its own repository and gets a row on the **[Board](BOARD.md)**.
 
