@@ -6,7 +6,7 @@
 <p align="center">
   <b>Vibe coding is the new release scene.</b><br>
   Anyone can build real software now, so put your name on it.<br>
-  VCC ships tools under one tag, with a catalog number and an NFO. Then you do it under yours.
+  VCC ships tools under one tag, with a catalog number and an NFO.
 </p>
 
 <p align="center">
