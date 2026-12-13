@@ -72,6 +72,10 @@ plain-language twin, and a fixed order of sections from RELEASE to THANKS.
 - **[`templates/TEMPLATE.nfo`](templates/TEMPLATE.nfo)**: a blank Release NFO v1, in CP437 bytes.
 - **[CHECKLIST.md](CHECKLIST.md)**: the release checklist. Don't post until every box is ticked.
 
+## Cohorts
+
+- **[vcc-cohorts](https://github.com/indicaindependent/vcc-cohorts)**: each cohort project, private in full and public as a sanitized snapshot.
+
 ## Find us
 
 **VCC on discord**: release announcements go to `#releases`. See the [official club site](https://www.vibecodingclub.co/).
