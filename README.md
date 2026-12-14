@@ -77,7 +77,7 @@ plain-language twin, and a fixed order of sections from RELEASE to THANKS.
 
 ## Cohorts
 
-- **[vcc-cohorts](https://github.com/indicaindependent/vcc-cohorts)**: each cohort project, private in full and public as a sanitized snapshot.
+- **[cohorts-public](https://github.com/vcc-cohorts/cohorts-public)**: each cohort project, private in full and public as a sanitized snapshot.
 - **[VibeMaestro](https://github.com/indicaindependent/vcc-vibemaestro-multi-agent-orchestrator)**: the builder's companion agent for VCC cohorts.
 
 ## Find us
