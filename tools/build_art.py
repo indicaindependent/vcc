@@ -23,6 +23,10 @@ RELEASES = [
          what="Two-way lanes for your Base44 Superagent. Signed, labelled, no copy-paste after setup.",
          status="RELEASED", status_col="green",
          facts=[("version", "0.3.3"), ("released", "2026-12-12"), ("licence", "Apache-2.0"), ("runs on", "Windows 10/11 + Linux")]),
+    dict(cat="VCC-003", name="VCC Badges", line="Earn it. Show it.",
+         what="Your Base44 badges on your GitHub profile. Web generator and one-file CLI.",
+         status="RELEASED", status_col="green",
+         facts=[("version", "2.0.0"), ("released", "2026-12-14"), ("licence", "MIT"), ("runs on", "Browser + Python 3")]),
 ]
 def esc(s): return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 def txt(x, y, s, size, fill, weight=400, family=SANS, anchor="start", ls=0):
@@ -53,6 +57,7 @@ def banner(c):
     b += shade(64, 252, 220, 14, c) + f'<rect x="284" y="252" width="712" height="14" fill="{c["green"]}"/>' + shade(996, 252, 220, 14, c, True)
     b += txt(64, 318, "VCC-001", 15, c["gold"], 800, MONO, ls=2) + txt(150, 318, "vcc-x402", 15, c["text"], 600, MONO)
     b += txt(310, 318, "VCC-002", 15, c["gold"], 800, MONO, ls=2) + txt(396, 318, "Lanewire", 15, c["text"], 600, MONO)
+    b += txt(540, 318, "VCC-003", 15, c["gold"], 800, MONO, ls=2) + txt(626, 318, "VCC Badges", 15, c["text"], 600, MONO)
     b += txt(1216, 318, "VCC ON DISCORD  .  THE VCC STANDARD v1  .  CC BY 4.0", 14, c["muted"], 700, MONO, "end", 1.5)
     return svg(1280, 356, b, "VCC. Open source, open minds. Vibe coding is the new release scene. Ship it. Fix it. Ship it again.", c)
 
@@ -75,7 +80,7 @@ def releases(c):
             b += txt(x + 18, y + 220, k.upper(), 16, c["muted"], 800, MONO, ls=1.5)
             b += txt(x + 18, y + 254, v, 24, c["text"], 700)
         y += 324
-    return svg(1280, y + 12, b, "The releases: VCC-001 vcc-x402, released v0.1.0 testnet 2026-12-07; VCC-002 Lanewire, released 0.3.3 2026-12-12", c)
+    return svg(1280, y + 12, b, "The releases: VCC-001 vcc-x402, released v0.1.0 testnet 2026-12-07; VCC-002 Lanewire, released 0.3.3 2026-12-12; VCC-003 VCC Badges, released 2.0.0 2026-12-14", c)
 
 def trust(c):
     steps = [("SOURCE", "The exact tag and commit,", "licence and notices."),

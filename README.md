@@ -10,14 +10,14 @@
 </p>
 
 <p align="center">
-  <code>2 releases</code> &nbsp;.&nbsp; <a href="STANDARD.md"><code>The VCC Standard v1</code></a> &nbsp;.&nbsp; <a href="RELEASE-NFO-v1.md"><code>Release NFO v1</code></a> &nbsp;.&nbsp; <code>CC BY 4.0</code> &nbsp;.&nbsp; <code>VCC on discord</code>
+  <code>3 releases</code> &nbsp;.&nbsp; <a href="STANDARD.md"><code>The VCC Standard v1</code></a> &nbsp;.&nbsp; <a href="RELEASE-NFO-v1.md"><code>Release NFO v1</code></a> &nbsp;.&nbsp; <code>CC BY 4.0</code> &nbsp;.&nbsp; <code>VCC on discord</code>
 </p>
 
 ## The releases
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/releases-light.svg">
-  <img src="docs/assets/releases-dark.svg" alt="VCC-001 vcc-x402: Tip. Sign. Settle. Released v0.1.0 testnet on 2026-12-07, Apache-2.0. VCC-002 Lanewire: Name it. Pair it. Hear it. Released 0.3.3 on 2026-12-12, Apache-2.0, Windows 10/11 and Linux." width="100%">
+  <img src="docs/assets/releases-dark.svg" alt="VCC-001 vcc-x402: Tip. Sign. Settle. Released v0.1.0 testnet on 2026-12-07, Apache-2.0. VCC-002 Lanewire: Name it. Pair it. Hear it. Released 0.3.3 on 2026-12-12, Apache-2.0, Windows 10/11 and Linux. VCC-003 VCC Badges: Earn it. Show it. Released 2.0.0 on 2026-12-14, MIT, browser and Python 3." width="100%">
 </picture>
 
 **[VCC-001 . vcc-x402](https://github.com/indicaindependent/vcc-x402)**: pay-per-command micropayments for Discord.
@@ -25,6 +25,9 @@ One signature, USDC wallet to wallet. [Release v0.1.0](https://github.com/indica
 
 **[VCC-002 . Lanewire](https://github.com/indicaindependent/vcc-lanewire)**: two-way lanes for your Base44 Superagent.
 Signed, labelled, no copy-paste after setup. [Release 0.3.3](https://github.com/indicaindependent/vcc-lanewire/releases/tag/v0.3.3) (Windows).
+
+**[VCC-003 . VCC Badges](https://github.com/indicaindependent/vcc-base44-badges)**: your Base44 badges on your GitHub profile.
+Paste your profile link, get a card. [Make yours in the browser](https://indicaindependent.github.io/vcc-base44-badges/) . [Release 2.0.0](https://github.com/indicaindependent/vcc-base44-badges/releases/tag/v2.0.0).
 
 Every release lives in its own repository and gets a row on the **[Board](BOARD.md)**.
 
