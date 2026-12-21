@@ -17,7 +17,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="docs/assets/releases-light.svg">
-  <img src="docs/assets/releases-dark.svg" alt="VCC-001 vcc-x402: Tip. Sign. Settle. Released v0.1.0 testnet on 2026-12-07, Apache-2.0. VCC-002 Lanewire: Name it. Pair it. Hear it. Released 0.3.3 on 2026-12-12, Apache-2.0, Windows 10/11 and Linux. VCC-003 VCC Badges: Earn it. Show it. Released 2.0.0 on 2026-12-14, MIT, browser and Python 3." width="100%">
+  <img src="docs/assets/releases-dark.svg" alt="VCC-001 vcc-x402: Tip. Sign. Settle. Released v0.1.0 testnet on 2026-12-07, Apache-2.0. VCC-002 Lanewire: Name it. Pair it. Hear it. Released 0.3.3 on 2026-12-12, Apache-2.0, Windows 10/11 and Linux. VCC-003 VCC Badges: Earn it. Show it. Released 2.0.0 on 2026-12-14, MIT, browser and Python 3. VCC-004 Pin 0: Six chambers. One front door. Released 1.0.0 on 2026-12-21, Apache-2.0." width="100%">
 </picture>
 
 **[VCC-001 . vcc-x402](https://github.com/indicaindependent/vcc-x402)**: pay-per-command micropayments for Discord.
@@ -28,6 +28,9 @@ Signed, labelled, no copy-paste after setup. [Release 0.3.3](https://github.com/
 
 **[VCC-003 . VCC Badges](https://github.com/indicaindependent/vcc-base44-badges)**: your Base44 badges on your GitHub profile.
 Paste your profile link, get a card. [Make yours in the browser](https://indicaindependent.github.io/vcc-base44-badges/) . [Release 2.0.0](https://github.com/indicaindependent/vcc-base44-badges/releases/tag/v2.0.0).
+
+**[VCC-004 . Pin 0](https://github.com/indicaindependent/vcc-pin0)**: a private AI assistant with six expert chambers, on your own machine.
+Runs on Linux with one GPU; risky requests are held, never run. [Release 1.0.0](https://github.com/indicaindependent/vcc-pin0/releases/tag/v1.0.0).
 
 Every release lives in its own repository and gets a row on the **[Board](BOARD.md)**.
 

@@ -8,6 +8,7 @@ certification.
 | **VCC-001** | **vcc-x402**: x402 micropayments for Discord | Released: v0.1.0 (testnet), 2026-12-07 | [repo](https://github.com/indicaindependent/vcc-x402) . [release](https://github.com/indicaindependent/vcc-x402/releases/tag/v0.1.0) . [claims](https://github.com/indicaindependent/vcc-x402/blob/main/CLAIMS.md) |
 | **VCC-002** | **Lanewire**: two-way lanes for your Base44 Superagent | Released: 0.3.3, 2026-12-12 | [repo](https://github.com/indicaindependent/vcc-lanewire) . [release](https://github.com/indicaindependent/vcc-lanewire/releases/tag/v0.3.3) . [claims](https://github.com/indicaindependent/vcc-lanewire/blob/main/CLAIMS.md) |
 | **VCC-003** | **VCC Badges**: your Base44 badges on your GitHub profile | Released: 2.0.0, 2026-12-14 | [repo](https://github.com/indicaindependent/vcc-base44-badges) . [release](https://github.com/indicaindependent/vcc-base44-badges/releases/tag/v2.0.0) . [claims](https://github.com/indicaindependent/vcc-base44-badges/blob/main/CLAIMS.md) . [web](https://indicaindependent.github.io/vcc-base44-badges/) |
+| **VCC-004** | **Pin 0**: a private AI assistant with six expert chambers, on your own machine | Released: 1.0.0, 2026-12-21 | [repo](https://github.com/indicaindependent/vcc-pin0) . [release](https://github.com/indicaindependent/vcc-pin0/releases/tag/v1.0.0) . [claims](https://github.com/indicaindependent/vcc-pin0/blob/main/CLAIMS.md) |
 
 VCC-001 shipped before this standard was written, and claims no retroactive compliance.
 
