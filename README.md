@@ -30,7 +30,7 @@ Signed, labelled, no copy-paste after setup. [Release 0.3.3](https://github.com/
 Paste your profile link, get a card. [Make yours in the browser](https://indicaindependent.github.io/vcc-base44-badges/) . [Release 2.0.0](https://github.com/indicaindependent/vcc-base44-badges/releases/tag/v2.0.0).
 
 **[VCC-004 . Pin 0](https://github.com/indicaindependent/vcc-pin0)**: a private AI assistant with six expert chambers, on your own machine.
-Runs on Linux with one GPU; risky requests are held, never run; swap the six chambers from packs. [Release 1.1.2](https://github.com/indicaindependent/vcc-pin0/releases/tag/v1.1.2). Pin 0 continues as an IIM release: [1.5.0](https://github.com/indicaindependent/pin0/releases/tag/v1.5.1).
+Runs on Linux with one GPU; risky requests are held, never run; swap the six chambers from packs. [Release 1.1.2](https://github.com/indicaindependent/vcc-pin0/releases/tag/v1.1.2). Pin 0 continues as an IIM release: [1.5.1](https://github.com/indicaindependent/pin0/releases/tag/v1.5.1).
 
 Every release lives in its own repository and gets a row on the **[Board](BOARD.md)**.
 
